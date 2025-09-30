@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Menu Kopi | Kenangan Jiwa</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #121212;
+      color: white;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav {
+      background-color: #000;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .logo span {
+      color: #c59d6b;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+    }
+
+    .menu-section {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .menu-section h2 {
+      font-size: 36px;
+      margin-bottom: 10px;
+      color: #c59d6b;
+    }
+
+    .menu-section p {
+      color: #bbb;
+      max-width: 600px;
+      margin: 0 auto 40px;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 40px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .menu-item {
+      text-align: center;
+    }
+
+    .menu-item img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 10px;
+      border: 3px solid #c59d6b;
+    }
+
+    .menu-item h3 {
+      font-size: 18px;
+      margin-bottom: 5px;
+    }
+
+    .menu-item p {
+      color: #999;
+      font-size: 14px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #aaa;
+      font-size: 14px;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">kenangan<span>jiwa.</span></div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="tentang.html">Tentang Kami</a>
+      <a href="menu.html">Menu</a>
+      <a href="kontak.html">Kontak</a>
+    </div>
+  </nav>
+
+  <section class="menu-section">
+    <h2>Daftar Menu Lengkap</h2>
+    <p>Semua jenis kopi spesial yang kami sediakan untuk Anda.</p>
+    <div class="menu-grid">
+      <div class="menu-item">
+        <img src="espreso.png.jpg" alt="Espresso" />
+        <h3>Espresso</h3>
+        <p>Rp 15.000,00</p>
+      </div>
+      <div class="menu-item">
+        <img src="kopi-americano.jpg" alt="Americano" />
+        <h3>Americano</h3>
+        <p>Rp 21.000,00</p>
+      </div>
+      <div class="menu-item">
+        <img src="latte.jpg" alt="Latte" />
+        <h3>Latte</h3>
+        <p>Rp 25.000,00</p>
+      </div>
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="Cappuccino" />
+        <h3>Cappuccino</h3>
+        <p>Rp 23.000,00</p>
+      </div>
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1526403226783-8b6c70cc6f64" alt="Mochaccino" />
+        <h3>Mochaccino</h3>
+        <p>Rp 27.000,00</p>
+      </div>
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445" alt="Flat White" />
+        <h3>Flat White</h3>
+        <p>Rp 26.000,00</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Kenangan Jiwa. Semua Hak Dilindungi.
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kontak | Kenangan Jiwa</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #121212;
+      color: white;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav {
+      background-color: #000;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .logo span {
+      color: #c59d6b;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+    }
+
+    .kontak-section {
+      padding: 60px 20px;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .kontak-section h2 {
+      font-size: 36px;
+      color: #c59d6b;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .kontak-section form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .kontak-section input,
+    .kontak-section textarea {
+      padding: 12px;
+      border: none;
+      border-radius: 5px;
+      background: #2a2a2a;
+      color: white;
+      font-size: 14px;
+    }
+
+    .kontak-section button {
+      padding: 12px;
+      background-color: #c59d6b;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .kontak-section button:hover {
+      background-color: #b38754;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #aaa;
+      font-size: 14px;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">kenangan<span>jiwa.</span></div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="tentang.html">Tentang Kami</a>
+      <a href="menu.html#menu">Menu</a>
+      <a href="kontak.html">Kontak</a>
+    </div>
+  </nav>
+
+  <section class="kontak-section">
+    <h2>Hubungi Kami</h2>
+    <form onsubmit="window.location.href='menu.html'; return false;">
+      <input type="text" placeholder="Nama Anda" required />
+      <input type="email" placeholder="Email Anda" required />
+      <textarea rows="5" placeholder="Pesan Anda" required></textarea>
+      <button type="submit">Kirim Pesan</button>
+    </form>
+  </section>
+
+  <footer>
+    &copy; 2025 Kenangan Jiwa. Semua Hak Dilindungi.
+  </footer>
+
+</body>
+</html>
